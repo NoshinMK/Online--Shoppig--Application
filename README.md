@@ -23,4 +23,19 @@ Project Modules
 - Backend: postgreSQL
 - Version Control: Git and GitHub
 
+User Registration Module-
+
+The User Registration Module allows new customers to create accounts and existing customers to access their accounts.
+
+Feature:
+
+1. User Sign-Up: New users can register using their name, email address, and password.
+2. User Login: Registered users can log in using their credentials.
+3. Email Validation:Validates the email address entered by the user.
+4. Password Security: Ensures passwords meet basic security requirements.
+5. Profile Management: Allows users to view and update their personal information.
+
+Objecive:
+to provide a secure connection throughout the aplication system 
+
 
